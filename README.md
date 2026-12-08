@@ -6,6 +6,8 @@ Speculum is a desktop writers' room for screenwriters and novelists. You talk to
 
 The bundled work is Hamlet by William Shakespeare (public domain), with packs for Hamlet and Ophelia. All of it is sample data. It stands in for your own screenplay or novel.
 
+![Speculum with the Hamlet sample: timeline, tesseract view and the room panel](docs/images/main-screen.png)
+
 ## Why
 
 A language model has no memory of your script. What a character "knows" is whatever you put in the prompt. If the prompt holds a summary of the whole script, the character at page 12 knows what happens on page 90, and the conversation is useless for checking page 12.
