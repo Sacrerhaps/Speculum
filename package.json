@@ -1,0 +1,34 @@
+{
+  "name": "speculum",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A local writers' room where each character knows only what has happened up to their moment in story time.",
+  "license": "MIT",
+  "author": "Fatih Dağ",
+  "main": "./out/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "start": "electron-vite preview",
+    "typecheck": "tsc -p tsconfig.node.json --noEmit && tsc -p tsconfig.web.json --noEmit",
+    "test": "vitest run",
+    "selftest": "electron-vite build && SPECULUM_SELFTEST=1 electron .",
+    "browser": "vite --config vite.browser.config.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.3.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.5",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "electron": "^44.7.0",
+    "electron-vite": "^5.0.0",
+    "typescript": "^7.0.2",
+    "vite": "^7.3.7",
+    "vitest": "^3.2.0"
+  }
+}
