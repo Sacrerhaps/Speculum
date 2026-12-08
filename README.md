@@ -1,4 +1,4 @@
-[![ci](https://github.com/Sacrerhaps/speculum/actions/workflows/ci.yml/badge.svg)](https://github.com/Sacrerhaps/speculum/actions/workflows/ci.yml)
+[![ci](https://github.com/Sacrerhaps/Speculum/actions/workflows/ci.yml/badge.svg)](https://github.com/Sacrerhaps/Speculum/actions/workflows/ci.yml)
 
 # Speculum
 
